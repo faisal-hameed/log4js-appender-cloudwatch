@@ -29,11 +29,11 @@
 		"test:watch": "node --test --watch --env-file=.env --loader=ts-node/esm index.test.mts"
 	},
 	"dependencies": {
-		"@aws-sdk/client-cloudwatch-logs": "~3.577.0",
+		"@aws-sdk/client-cloudwatch-logs": "~3.965.0",
 		"log4js-layout-json": "^0.2.0"
 	},
 	"devDependencies": {
-		"@smithy/config-resolver": "~3.0.0",
+		"@smithy/config-resolver": "~4.4.5",
 		"@types/node": "^22.7.0",
 		"dprint": "^0.47.0",
 		"ts-node": "~10.9.0",
